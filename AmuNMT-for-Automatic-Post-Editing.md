@@ -44,7 +44,7 @@ Next type ```make```. The included files should provide all input files, model f
     AMU_ensemble4-mt_CONTRASTIVE
     AMU_ensemble4-src_CONTRASTIVE
 
-The configuration file for the best ensemble has been included below. It assumes the presence and availability of three GPUs in the line ```devices: [0, 1, 2]```, you want to change it to one device by ```devices: [0]```. 
+The configuration file for the best ensemble ```models/configs/mtsrc-pe.ensemble.ape.tuned.yml``` has been included below. It assumes the presence and availability of three GPUs in the line ```devices: [0, 1, 2]```, you want to change it to one device by ```devices: [0]```. 
 
     # amunn config file
 
