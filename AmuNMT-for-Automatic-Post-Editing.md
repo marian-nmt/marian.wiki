@@ -19,5 +19,15 @@ This page provides data and model files for our shared task winning APE system d
 ## Artificially created data
 http://odkrywka.wmi.amu.edu.pl/static/data/ape/data.tgz
 
+    data
+    ├── 4M
+    │   ├── 4M.mt
+    │   ├── 4M.pe
+    │   └── 4M.src
+    └── 500K
+        ├── 500K.mt
+        ├── 500K.pe
+        └── 500K.src
+
 ## Models and config files
 http://odkrywka.wmi.amu.edu.pl/static/data/ape/system.tgz
