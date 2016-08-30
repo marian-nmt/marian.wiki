@@ -34,7 +34,13 @@ This file contains the artificially generated post-editing triplets described in
 ## Models and config files
 [Download the system](http://odkrywka.wmi.amu.edu.pl/static/data/ape/system.tgz) (2.7G)
 
-We also provide the complete primary system and two contrastive variants. To create the submitted output, locate the ```Makefile``` and provide the path to the main directory of your working AmuNMT tool (GPU version). Next type ```make```. The included files should provide all input files, model files and scripts to produce our exact submission. In the future we will provide more hints on how to train a similar system.  
+We also provide the complete primary system and two contrastive variants. To create the submitted output, locate the ```Makefile``` and provide the path to the main directory of your working AmuNMT tool (GPU version). Next type ```make```. The included files should provide all input files, model files and scripts to produce our exact submission. In the end you should see the three submission files:
+
+    AMU_ensemble8-mt+src_PRIMARY
+    AMU_ensemble4-mt_CONTRASTIVE
+    AMU_ensemble4-src_CONTRASTIVE
+
+In the future we will provide more hints on how to train a similar system.  
 
     system
     ├── data
