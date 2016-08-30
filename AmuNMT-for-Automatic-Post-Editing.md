@@ -44,7 +44,7 @@ Next type ```make```. The included files should provide all input files, model f
     AMU_ensemble4-mt_CONTRASTIVE
     AMU_ensemble4-src_CONTRASTIVE
 
-In the future we will provide more hints on how to train a similar system.  
+In the future we will provide more hints on how to train a similar system. Currently we supply the following files:
 
     system
     ├── data
@@ -82,3 +82,5 @@ In the future we will provide more hints on how to train a similar system.
     └── test
         ├── test.mt
         └── test.src
+
+where ```data``` contains truecasing models and BPE codes. ```models/configs``` provides the configuration files for ```amun``` to load the model ensembles located in ```mt-pe``` (monolingual model, trained on MT-output and post-editing data) and ```src-pe``` (bilingual model, trained on source and post-editing data).
