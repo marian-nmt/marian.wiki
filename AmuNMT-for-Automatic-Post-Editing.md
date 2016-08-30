@@ -145,4 +145,4 @@ In the future we will provide more hints on how to train a similar system. Curre
         ├── test.mt
         └── test.src
 
-where ```data``` contains truecasing models and BPE codes. ```models/configs``` provides the configuration files for ```amun``` to load the model ensembles located in ```mt-pe``` (monolingual model, trained on MT-output and post-editing data) and ```src-pe``` (bilingual model, trained on source and post-editing data).
+where ```data``` contains truecasing models and BPE codes. ```models/configs``` provides the configuration files for ```amun``` to load the model ensembles located in ```mt-pe``` (monolingual model, trained on MT-output and post-editing data) and ```src-pe``` (bilingual model, trained on source and post-editing data). ```test``` contains the blind test set, ground truth and evaluation scripts are again available from the [shared task page](http://www.statmt.org/wmt16/ape-task.html).
