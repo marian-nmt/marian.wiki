@@ -44,6 +44,68 @@ Next type ```make```. The included files should provide all input files, model f
     AMU_ensemble4-mt_CONTRASTIVE
     AMU_ensemble4-src_CONTRASTIVE
 
+The configuration file for the best ensemble has been included below:
+
+    # amunn config file
+
+    relative-paths: yes
+
+    # Scorer configuration
+    scorers:
+      F0:
+        type: Nematus
+        path: ../mt-pe/model.iter260000.npz
+      F1:
+        type: Nematus
+        path: ../mt-pe/model.iter270000.npz
+      F2:
+        type: Nematus
+        path: ../mt-pe/model.iter280000.npz
+      F3:
+        type: Nematus
+        path: ../mt-pe/model.iter290000.npz
+      F4:
+        type: Nematus
+        path: ../src-pe/model.iter340000.npz
+        tab: 1
+      F5:
+        type: Nematus
+        path: ../src-pe/model.iter350000.npz
+        tab: 1
+      F6:
+        type: Nematus
+        path: ../src-pe/model.iter360000.npz
+        tab: 1
+      F7:
+        type: Nematus
+        path: ../src-pe/model.iter370000.npz
+        tab: 1
+      F8:
+        type: APE
+
+    source-vocab:
+      - ../mt-pe/vocab.mt.json
+      - ../src-pe/vocab.src.json
+    target-vocab: ../mt-pe/vocab.pe.json
+
+    weights:
+      F0: 0.0679875234050288
+      F1: 0.136272622440232
+      F2: 0.0447424881348462
+      F3: 0.0505810091549122
+      F4: 0.119029214497868
+      F5: -0.0291262004966649
+      F6: -0.0348248568202612
+      F7: 0.131424048800743
+      F8: 0.386012036249443
+
+    beam-size: 12
+    normalize: yes
+    n-best: no
+
+    devices: [0, 1, 2]
+    threads-per-device: 1
+
 In the future we will provide more hints on how to train a similar system. Currently we supply the following files:
 
     system
