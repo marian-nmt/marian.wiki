@@ -31,3 +31,41 @@ http://odkrywka.wmi.amu.edu.pl/static/data/ape/data.tgz
 
 ## Models and config files
 http://odkrywka.wmi.amu.edu.pl/static/data/ape/system.tgz
+
+    system
+    ├── data
+    │   ├── de.bpe
+    │   ├── en.bpe
+    │   ├── true.de
+    │   └── true.en
+    ├── Makefile
+    ├── models
+    │   ├── configs
+    │   │   ├── mt-pe.ensemble4.tuned.yml
+    │   │   ├── mtsrc-pe.ensemble.ape.tuned.yml
+    │   │   └── src-pe.ensemble4.yml
+    │   ├── mt-pe
+    │   │   ├── model.iter260000.npz
+    │   │   ├── model.iter270000.npz
+    │   │   ├── model.iter280000.npz
+    │   │   ├── model.iter290000.npz
+    │   │   ├── vocab.mt.json
+    │   │   └── vocab.pe.json
+    │   └── src-pe
+    │       ├── model.iter340000.npz
+    │       ├── model.iter350000.npz
+    │       ├── model.iter360000.npz
+    │       ├── model.iter370000.npz
+    │       ├── vocab.pe.json
+    │       └── vocab.src.json
+    ├── scripts
+    │   ├── apply_bpe.py
+    │   ├── deescape-special-chars.perl
+    │   ├── detruecase.perl
+    │   ├── escape-special-chars.perl
+    │   ├── prepare_submission.py
+    │   ├── truecase.perl
+    │   └── unproc.sh
+    └── test
+        ├── test.mt
+        └── test.src
