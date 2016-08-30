@@ -78,8 +78,7 @@ In the future we will provide more hints on how to train a similar system.
     │   ├── detruecase.perl
     │   ├── escape-special-chars.perl
     │   ├── prepare_submission.py
-    │   ├── truecase.perl
-    │   └── unproc.sh
+    │   └── truecase.perl
     └── test
         ├── test.mt
         └── test.src
