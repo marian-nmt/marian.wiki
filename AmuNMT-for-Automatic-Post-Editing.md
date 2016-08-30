@@ -1,7 +1,7 @@
 # The Winning System of the WMT 2016 APE Shared Task
 
 This page provides data and model files for our shared task winning APE system described in
-[Marcin Junczys-Dowmunt and Roman Grundkiewicz (2016). Log-linear Combinations of Monolingual and Bilingual Neural Machine Translation Models for Automatic Post-Editing](http://www.aclweb.org/anthology/W16-2378). If you use any of the data or systems please cite:
+[M. Junczys-Dowmunt, R. Grundkiewicz (2016). Log-linear Combinations of Monolingual and Bilingual Neural Machine Translation Models for Automatic Post-Editing](http://www.aclweb.org/anthology/W16-2378). If you use any of the data or systems please cite:
 
     @InProceedings{junczysdowmunt-grundkiewicz:2016:WMT,
        author    = {Junczys-Dowmunt, Marcin  and  Grundkiewicz, Roman},
