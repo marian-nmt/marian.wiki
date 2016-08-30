@@ -38,13 +38,13 @@ We also provide the complete primary system and two contrastive variants. To cre
 
     AMUNMT=/home/marcinj/Badania/amunmt 
 
-Next type ```make```. The included files should provide all input files, model files and scripts to produce our exact submission. In the end you should see the three submission files:
+Next type ```make```. The included files should provide all input files, model files and scripts to produce our exact submission. You may need to change the number of GPU devices, as the original configs assume three GPUs. In the end you should see the three submission files:
 
     AMU_ensemble8-mt+src_PRIMARY
     AMU_ensemble4-mt_CONTRASTIVE
     AMU_ensemble4-src_CONTRASTIVE
 
-The configuration file for the best ensemble has been included below:
+The configuration file for the best ensemble has been included below. It assumes the presence and availability of three GPUs in the line ```devices: [0, 1, 2]```, you want to change it to one device by ```devices: [0]```. 
 
     # amunn config file
 
