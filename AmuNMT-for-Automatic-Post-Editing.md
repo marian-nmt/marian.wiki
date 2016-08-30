@@ -19,6 +19,8 @@ This page provides data and model files for our shared task winning APE system d
 ## Artificially created data
 http://odkrywka.wmi.amu.edu.pl/static/data/ape/data.tgz
 
+This file contains the artificially generated post-editing triplets described in Table 1 of the paper. "4M" is the larger set denoted as "round-trip.n10" in that table, 500K is the smaller set denoted as "round-trip.n1". The 20 times oversampled original training data for the shared task is not included, but can be obtained from the original [shared task page](http://www.statmt.org/wmt16/ape-task.html).
+
     data
     ├── 4M
     │   ├── 4M.mt
