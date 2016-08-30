@@ -1,7 +1,7 @@
 # The Winning System of the WMT 2016 APE Shared Task
 
 This page provides data and model files for our shared task winning APE system described in
-[M. Junczys-Dowmunt, R. Grundkiewicz (2016). Log-linear Combinations of Monolingual and Bilingual Neural Machine Translation Models for Automatic Post-Editing](http://www.aclweb.org/anthology/W16-2378){:target="_blank"}. If you use any of the data, systems or ideas, please cite:
+[M. Junczys-Dowmunt, R. Grundkiewicz (2016). Log-linear Combinations of Monolingual and Bilingual Neural Machine Translation Models for Automatic Post-Editing](http://www.aclweb.org/anthology/W16-2378). If you use any of the data, systems or ideas, please cite:
 
     @InProceedings{junczysdowmunt-grundkiewicz:2016:WMT,
        author    = {Junczys-Dowmunt, Marcin  and  Grundkiewicz, Roman},
@@ -19,7 +19,7 @@ This page provides data and model files for our shared task winning APE system d
 ## Artificially created data
 [Download the training data](http://odkrywka.wmi.amu.edu.pl/static/data/ape/data.tgz) (514M)
 
-This file contains the artificially generated post-editing triplets described in Table 1 of the paper. "4M" is the larger set denoted as "round-trip.n10" in that table, 500K is the smaller set denoted as "round-trip.n1". The 20 times oversampled original training data for the shared task is not included, but can be obtained from the original [shared task page](http://www.statmt.org/wmt16/ape-task.html){:target="_blank"}.
+This file contains the artificially generated post-editing triplets described in Table 1 of the paper. "4M" is the larger set denoted as "round-trip.n10" in that table, 500K is the smaller set denoted as "round-trip.n1". The 20 times oversampled original training data for the shared task is not included, but can be obtained from the original [shared task page](http://www.statmt.org/wmt16/ape-task.html).
 
     data
     ├── 4M
